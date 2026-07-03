@@ -10,8 +10,8 @@ public class Prefix_Suffix_Sum_Including_Index {
         int[]left = new int[k.length];
         left[0]=k[0];
         for(int i=1;i<k.length;i++){
-            left[i]=left[i-1]+k[i];
-//            left[i]=Math.max(left[i-1],k[i]); 02:18:14
+//            left[i]=left[i-1]+k[i];
+            left[i]=Math.max(left[i-1],k[i]);// 02:18:14
         }
         for(int kc=0;kc<k.length;kc++){
             System.out.print(left[kc]+" ");
@@ -22,8 +22,8 @@ public class Prefix_Suffix_Sum_Including_Index {
         int[]left = new int[k.length];
         left[k.length-1]=k[k.length-1];
         for(int i=k.length-2;i>=0;i--){
-            left[i]=left[i+1]+k[i];
-//            left[i]=Math.max(left[i-1],k[i]); 02:18:14
+//            left[i]=left[i+1]+k[i];
+            left[i]=Math.max(left[i+1],k[i]); //02:18:14
         }
         for(int kc=0;kc<k.length;kc++){
             System.out.print(left[kc]+" ");

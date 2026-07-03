@@ -3,7 +3,7 @@ package com.dailycodework.Lec8;
 public class Range_Reverse_Array {
     public static void main(String[] args) {
         int[] k = {21,30,31};
-        Rev(k,0,2);
+        Rev(k,1,2);
         for(int kc=0;kc<k.length;kc++){
             System.out.print(k[kc]+" ");
         }
