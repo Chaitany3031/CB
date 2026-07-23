@@ -1,5 +1,11 @@
 import java.util.*;
-public class Main {
+public class Circular_SubArray {
+
+    /*
+1
+7
+8 -8 9 -9 10 -11 12
+    */
     public static void main(String args[]) {
         Scanner ck = new Scanner(System.in);
         int k = ck.nextInt();
